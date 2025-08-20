@@ -58,11 +58,13 @@ public class CoffeeOrderBoard {
     }
 
     public String draw(){
+
         StringBuilder sb = new StringBuilder("Current state of queue:\n");
         for (Order o : orders.values()) {
             sb.append(o).append("\n");
         }
         logger.debug("draw with size={}", orders.size());
         return sb.toString();
+
     }
 }
